@@ -55,7 +55,7 @@ preparation for the Cisco CCNA certification.
 
 **Status:** Completed — CCNA certified.
 
-### Network & Cybersecurity Homelab
+### [Network & Cybersecurity Homelab](https://github.com/krzbra/homelab-network-security)
 
 An ongoing personal infrastructure project focused on
 network security, virtualization and system administration.
@@ -68,7 +68,7 @@ network security, virtualization and system administration.
 - NetBox infrastructure documentation
 - Root cause analysis and architectural decisions
 
-**Status:** In progress — public documentation coming soon.
+**Status:** In progress.
 
 ## Currently Learning
 
